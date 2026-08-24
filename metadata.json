@@ -1,0 +1,6 @@
+{
+  "name": "Sorry Bbu",
+  "description": "A heartfelt interactive apology website created with love by Shubh for his bbu Anu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
